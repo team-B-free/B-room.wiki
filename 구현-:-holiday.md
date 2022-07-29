@@ -98,16 +98,26 @@ GET http://localhost:3000/api/holiday?type=0
     "message": "성공",
     "data": [
         {
-            "id": 14,
-            "startDate": "2022-06-30T00:00:00.000Z",
-            "endDate": "2022-07-28T16:55:11.000Z",
-            "holidaySum": 2
+            "id": 20,
+            "startDate": "2022-07-28T15:00:00.000Z",
+            "endDate": "2022-08-04T15:00:00.000Z",
+            "holidaySum": 7,
+            "user": {
+                "id": 7,
+                "name": "7",
+                "email": "7@gmail.com"
+            }
         },
         {
-            "id": 11,
+            "id": 19,
             "startDate": "2022-06-30T00:00:00.000Z",
-            "endDate": "2022-07-28T16:47:53.000Z",
-            "holidaySum": 1
+            "endDate": "2022-07-29T13:38:28.000Z",
+            "holidaySum": 2,
+            "user": {
+                "id": 7,
+                "name": "7",
+                "email": "7@gmail.com"
+            }
         }
     ]
 }
