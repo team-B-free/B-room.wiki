@@ -86,7 +86,20 @@ GET /api/timelog?period=montly
     "status": 200,
     "isSuccess": true,
     "message": "성공",
-    "data" : {"id" : 1, "workTime" : 45}
+    "data" : [{
+        "id": 32,
+        "fromWork": "2022-07-28T09:00:00.000Z",
+        "toWork": "2022-07-28T18:05:53.000Z",
+        "workTime": 9
+    },
+    {
+        "id": 36,
+        "fromWork": "2022-07-27T08:58:23.000Z",
+        "toWork": "2022-07-27T18:01:23.000Z",
+        "workTime": 9
+    }
+    ...
+    ]
 }
 ```
 [montly]
@@ -95,7 +108,20 @@ GET /api/timelog?period=montly
     "status": 200,
     "isSuccess": true,
     "message": "성공",
-    "data" : {"id" : 1, "workTime" : 189}
+    "data" : [{
+        "id": 32,
+        "fromWork": "2022-07-28T09:00:00.000Z",
+        "toWork": "2022-07-28T18:05:53.000Z",
+        "workTime": 9
+    },
+    {
+        "id": 36,
+        "fromWork": "2022-07-27T08:58:23.000Z",
+        "toWork": "2022-07-27T18:01:23.000Z",
+        "workTime": 9
+    }
+    ...
+    ]
 }
 ```
 
