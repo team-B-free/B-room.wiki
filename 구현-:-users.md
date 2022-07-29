@@ -1,4 +1,4 @@
-Users 에 대한 상세 스펙 설명서 입니다.
+users 에 대한 상세 구현 문서입니다.
 
 기능 목록
 1. 회원가입
@@ -142,9 +142,7 @@ GET http://localhost:3000/api/users/1
 {
     "status": 200,
     "isSuccess": true,
-    "message": "성공"
-    "name" : "삐룸",
-    "email" : "broom@gmail.com",
-    "department" : "개발2팀"
+    "message": "성공",
+    "data" : {"name" : "삐룸", "email" : "broom@gmail.com", "department" : "개발2팀"}
 }
 ```
