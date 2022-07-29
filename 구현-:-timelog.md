@@ -49,6 +49,7 @@ PATCH http://localhost:3000/api/timelog/1
 {
     "status": 200,
     "isSuccess": true,
+    "message": "성공",
     "data" : {"id" : 1, "fromWork" : "2022-07-28 09:00:59", "toWork" : "2022-07-28 18:00:59", "workTime" : 9}
 }
 ```
