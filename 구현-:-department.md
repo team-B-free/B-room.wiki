@@ -87,22 +87,32 @@ GET http://localhost:3000/api/department
     "data": [
         {
             "id": 1,
-            "name": "신입",
+            "name": "신입사원",
             "companyDepartment": {
-                "createdAt": "2022-07-27T16:16:32.419Z",
-                "id": 1,
-                "name": "개발2팀"
+                "name": "디자인팀"
             }
         },
         {
             "id": 3,
-            "name": "신입2",
+            "name": "신입사원2",
             "companyDepartment": {
-                "createdAt": "2022-07-27T16:16:32.419Z",
-                "id": 1,
                 "name": "디자인팀"
             }
-        }
+        },
+        {
+            "id": 2,
+            "name": "경력사원",
+            "companyDepartment": {
+                "name": "개발팀"
+            }
+        },
+        {
+            "id": 4,
+            "name": "경력사원2",
+            "companyDepartment": {
+                "name": "개발팀"
+            }
+        },
     ]
 }
 ```
@@ -127,20 +137,18 @@ GET http://localhost:3000/api/department/1
     "data": [
         {
             "id": 1,
-            "name": "신입",
+            "name": "신입사원",
             "companyDepartment": {
-                "id": 1,
-                "name": "개발2팀"
+                "name": "디자인팀"
             }
         },
         {
             "id": 3,
-            "name": "신입3",
+            "name": "신입사원2",
             "companyDepartment": {
-                "id": 1,
-                "name": "개발2팀"
+                "name": "디자인팀"
             }
-        }
+        },
     ]
 }
 ```
