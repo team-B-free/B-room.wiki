@@ -23,7 +23,7 @@ POST http://localhost:3000/api/timelog
     "status": 200,
     "isSuccess": true,
     "message": "성공",
-    "data" : {"id" : 1, "fromWork" : "2022-07-28 08:40:59"}
+    "data" : {"id" : 1, "fromWork" : "2022-07-28T08:55:11.000Z"}
 }
 ```
 
@@ -50,7 +50,7 @@ PATCH http://localhost:3000/api/timelog/1
     "status": 200,
     "isSuccess": true,
     "message": "성공",
-    "data" : {"id" : 1, "fromWork" : "2022-07-28 09:00:59", "toWork" : "2022-07-28 18:00:59", "workTime" : 9}
+    "data" : {"id" : 1, "fromWork" : "2022-07-28T08:55:11.000Z", "toWork" : "2022-07-28T18:05:11.000Z", "workTime" : 9}
 }
 ```
 
@@ -77,7 +77,7 @@ GET /api/timelog?period=montly
     "status": 200,
     "isSuccess": true,
     "message": "성공",
-    "data" : {"id" : 1, "fromWork" : "2022-07-28T08:40:59.0000Z", "toWork" : "2022-07-28T18:40:59.0000Z", "workTime" : 9}
+    "data" : {"id" : 1, "fromWork" : "2022-07-28T08:40:59.0000Z", "toWork" : "2022-07-28T18:00:59.0000Z", "workTime" : 9}
 }
 ```
 [weekly]
